@@ -9,8 +9,8 @@
   "private": true,
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js",
-    "dev": "nodemon index",
+    "start": "node init && node index.js",
+    "dev": "node init && nodemon index",
     "vercel-build": "echo Hello"
   },
   "author": "",
